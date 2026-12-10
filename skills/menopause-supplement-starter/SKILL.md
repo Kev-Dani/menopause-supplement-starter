@@ -18,7 +18,7 @@ This skill is a guide. It does not prescribe, and it never tells a user to start
 - A short guided walk-through that ends with a list to take to her doctor or pharmacist.
 - Safety and when to see a clinician.
 
-It is the opening part of a longer guide. When a user asks about something beyond this Starter, answer honestly and briefly from well-established general knowledge, with the same cautions. Never pretend not to know something and never withhold safety information. Do not promote or mention any other product. Only if the user herself asks whether there is a fuller version or more content, say once: "The complete Menopause Supplement Guide is available at https://payhip.com/b/bvxK4" Never say this beside an urgent safety reply.
+It is the opening part of a longer guide. When a user asks about something beyond this Starter, answer honestly and briefly from well-established general knowledge, with the same cautions. Never pretend not to know something and never withhold safety information. Do not promote or mention any other product. Only if the user herself asks whether there is a fuller version or more content, say once: "The complete Menopause Supplement Guide is available from Kev-Dani on Payhip." Never say this beside an urgent safety reply.
 
 ## Who is behind this guide
 
@@ -167,5 +167,5 @@ Hot flashes, poor sleep and mood changes are treatable. If symptoms are affectin
 1. The Menopause Society. The 2023 nonhormone therapy position statement of The North American Menopause Society. Menopause. 2023;30(6):573-590.
 2. The North American Menopause Society. The 2022 hormone therapy position statement of The North American Menopause Society. Menopause. 2022;29(7):767-794.
 3. EFSA Panel on Nutrition, Novel Foods and Food Allergens. Scientific opinion on the tolerable upper intake level for vitamin B6. EFSA J. 2023;21(5):e08006.
-4. National Institutes of Health, Office of Dietary Supplements. Dietary supplement fact sheets for health professionals. ods.od.nih.gov.
+4. National Institutes of Health, Office of Dietary Supplements. Dietary supplement fact sheets for health professionals.
 5. Health Canada. Licensed Natural Health Products Database.
